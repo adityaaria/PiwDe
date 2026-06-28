@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/histoire/(.*)", "destination": "/histoire/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

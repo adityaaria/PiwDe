@@ -11,7 +11,9 @@ export default defineConfig({
         '@': new URL('./src', import.meta.url).pathname,
       },
     },
+    base: '/histoire/',
   },
+  outDir: 'dist/histoire',
   setupFile: '/src/histoire-setup.ts',
   theme: {
     title: 'PiwDe Playbook',

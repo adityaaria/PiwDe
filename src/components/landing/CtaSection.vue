@@ -29,8 +29,8 @@ defineOptions({ name: 'CtaSection' })
           Buka Playbook →
         </Button>
       </a>
-      <a href="http://localhost:6006" target="_blank">
-        <Button variant="secondary" class="!bg-transparent !text-[var(--lp-text-1)] !border-[var(--lp-border-mid)] hover:!border-[var(--lp-border-hi)] hover:!bg-[var(--lp-card-2)]">
+      <a href="/histoire/" target="_blank">
+        <Button variant="secondary" size="lg" class="w-full sm:w-auto h-12 px-8 group !bg-transparent !text-[var(--lp-text-1)] !border-[var(--lp-border-mid)] hover:!border-[var(--lp-border-hi)] hover:!bg-[var(--lp-card-2)]">
           Lihat Histoire
         </Button>
       </a>

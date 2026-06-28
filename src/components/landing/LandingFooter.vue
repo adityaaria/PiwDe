@@ -11,7 +11,7 @@ defineOptions({ name: 'LandingFooter' })
       <a href="#tokens" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Tokens</a>
       <a href="#components" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Components</a>
       <a href="#layout" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Layout</a>
-      <a href="http://localhost:6006" target="_blank" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Histoire</a>
+      <a href="/histoire/" target="_blank" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Histoire</a>
       <a href="/foundations/colors" class="text-[12px] text-[var(--lp-text-2)] hover:text-[var(--lp-text-1)] transition-colors">Playbook</a>
     </div>
   </footer>
