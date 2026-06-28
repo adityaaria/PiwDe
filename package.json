@@ -20,7 +20,8 @@
     "dev": "vite --config vite.playbook.config.ts",
     "story:dev": "histoire dev",
     "story:build": "histoire build",
-    "build": "vite build",
+    "build:lib": "vite build",
+    "build": "vite build --config vite.playbook.config.ts",
     "preview": "vite preview",
     "test": "vitest",
     "type-check": "vue-tsc --noEmit"
